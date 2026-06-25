@@ -86,7 +86,7 @@ flags.DEFINE_enum(
         "WideResnet28-10",
         "WideResnet40-4",
     ],
-    "Name of the model to train.",
+    "Name of the model to evaluate.",
 )
 flags.DEFINE_integer(
     "batch_size",
